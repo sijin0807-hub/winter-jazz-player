@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#1c120c">
-<title>겨울 재즈 연주곡 LP 플레이어 · 10곡</title>
-<meta name="description" content="포근한 겨울 어쿠스틱 재즈 연주곡 10곡 · 가사 없는 피아노·기타·재즈 트리오 LP 플레이어">
-<meta property="og:title" content="겨울 재즈 연주곡 LP 플레이어 · 10곡">
-<meta property="og:description" content="포근한 겨울 어쿠스틱 재즈 연주곡 10곡 · 가사 없는 피아노·기타·재즈 트리오">
+<title>겨울 재즈 연주곡 LP 플레이어 · 40곡</title>
+<meta name="description" content="포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 피아노·기타·색소폰·비브라폰·스트링스까지, 노래 없는 순수 연주곡 LP 플레이어">
+<meta property="og:title" content="겨울 재즈 연주곡 LP 플레이어 · 40곡">
+<meta property="og:description" content="포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 피아노·기타·색소폰·비브라폰·스트링스까지, 노래 없는 순수 연주곡">
 <meta property="og:type" content="website">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -140,6 +140,7 @@ button{font:inherit; color:inherit}
 .library{min-width:0; background:linear-gradient(180deg, var(--panel-2), var(--panel)); border:1px solid var(--line); border-radius:28px; padding:14px 12px 16px; box-shadow:var(--shadow)}
 .tabs{display:flex; gap:6px; padding:2px}
 .tabs .tab{padding:4px 14px}
+.lib-meta{margin-left:auto; align-self:center; padding-right:6px; font-size:11.5px; color:var(--faint); letter-spacing:.02em; white-space:nowrap}
 .tab{appearance:none; border:none; min-width:0; min-height:46px; border-radius:14px; background:transparent; color:var(--quiet); font-weight:700; font-size:13px; letter-spacing:-.02em; padding:4px 2px; display:flex; align-items:center; justify-content:center; gap:3px; white-space:nowrap; cursor:pointer; transition:transform .12s ease-out, background .15s}
 .tab .cnt{font-weight:600; font-size:11.5px; opacity:.8}
 .tab[aria-pressed="true"]{background:var(--evergreen); color:var(--cream); box-shadow:inset 0 0 0 1px var(--evergreen-line)}
@@ -208,7 +209,7 @@ button{font:inherit; color:inherit}
 
   <header class="head">
     <h1>겨울 재즈 연주곡 LP</h1>
-    <p>포근한 겨울 어쿠스틱 재즈 연주곡 10곡 · 가사 없는 피아노·기타·재즈 트리오</p>
+    <p>포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 노래 없는 순수 연주곡 · 총 약 80분</p>
   </header>
 
   <div class="stage">
@@ -240,8 +241,8 @@ button{font:inherit; color:inherit}
       <div class="now">
         <span class="now-no" id="nowNo">01</span>
         <div class="now-text">
-          <h2 class="now-title" id="nowTitle">첫눈 내리는 창가의 커피</h2>
-          <p class="now-sub" id="nowSub">포근한 아침, 커피 향과 첫눈</p>
+          <h2 class="now-title" id="nowTitle">겨울 아침 피아노 카페</h2>
+          <p class="now-sub" id="nowSub">맑은 피아노 솔로와 잔잔한 브러시 드럼</p>
         </div>
         <button class="now-heart" id="nowHeart" type="button" aria-label="현재 곡 즐겨찾기" aria-pressed="false">
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.2-4.4-7.2-9.6A4.1 4.1 0 0 1 12 8.2a4.1 4.1 0 0 1 7.2 2.5c0 5.2-7.2 9.6-7.2 9.6z"/></svg>
@@ -285,6 +286,7 @@ button{font:inherit; color:inherit}
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.2-4.4-7.2-9.6A4.1 4.1 0 0 1 12 8.2a4.1 4.1 0 0 1 7.2 2.5c0 5.2-7.2 9.6-7.2 9.6z"/></svg>
           즐겨찾기만 <span class="cnt" id="favCnt">0</span>
         </button>
+        <span class="lib-meta">SIDE A · INSTRUMENTAL · 40곡</span>
       </div>
 
       <ol class="list" id="list"></ol>
@@ -294,7 +296,7 @@ button{font:inherit; color:inherit}
       </div>
 
       <div class="foot">
-        <p class="foot-note">겨울 재즈 연주곡 LP 플레이어 · 10곡 (가사 없는 연주곡)</p>
+        <p class="foot-note">겨울 재즈 연주곡 LP 플레이어 · 40곡 (노래 없는 연주곡 · 총 약 80분)</p>
         <p class="foot-note">하트와 마지막으로 듣던 곡은 이 브라우저에 저장돼요.</p>
       </div>
     </section>
@@ -306,7 +308,7 @@ button{font:inherit; color:inherit}
 
 <script>
 (function(){
-  var TRACKS = [{"n":1,"type":"inst","title":"겨울 아침 피아노 카페","sub":"맑은 피아노 솔로와 잔잔한 브러시 드럼","sec":120,"lyrics":"","file":"tracks/track-01.mp3"},{"n":2,"type":"inst","title":"눈 내리는 창가의 기타","sub":"포근한 어쿠스틱 기타 리드, 따뜻한 베이스","sec":116,"lyrics":"","file":"tracks/track-02.mp3"},{"n":3,"type":"inst","title":"조용한 서점의 오후","sub":"차분하고 아늑한 피아노·콘트라베이스 트리오","sec":120,"lyrics":"","file":"tracks/track-03.mp3"},{"n":4,"type":"inst","title":"따뜻한 코코아 한 모금","sub":"부드러운 로즈 일렉피아노, 나른한 스윙","sec":120,"lyrics":"","file":"tracks/track-04.mp3"},{"n":5,"type":"inst","title":"성탄절 거리의 오르골","sub":"은은한 글로켄슈필·오르골과 현악 피아노","sec":120,"lyrics":"","file":"tracks/track-05.mp3"},{"n":6,"type":"inst","title":"가로등 아래 느린 스윙","sub":"편안한 미디엄 스윙 재즈 트리오","sec":120,"lyrics":"","file":"tracks/track-06.mp3"},{"n":7,"type":"inst","title":"벽난로 곁의 첼로와 피아노","sub":"따뜻한 첼로 선율과 잔잔한 피아노 반주","sec":120,"lyrics":"","file":"tracks/track-07.mp3"},{"n":8,"type":"inst","title":"밤하늘의 눈꽃 왈츠","sub":"부드러운 3/4박자 재즈 왈츠 연주곡","sec":120,"lyrics":"","file":"tracks/track-08.mp3"},{"n":9,"type":"inst","title":"연말 밤의 작은 라운지","sub":"세련되고 아늑한 심야 재즈 바 무드","sec":120,"lyrics":"","file":"tracks/track-09.mp3"},{"n":10,"type":"inst","title":"새벽빛이 번지는 겨울날","sub":"고요하고 희망적인 피아노·기타 여운","sec":119,"lyrics":"","file":"tracks/track-10.mp3"}];
+  var TRACKS = [{"n":1,"type":"inst","title":"겨울 아침 피아노 카페","sub":"맑은 피아노 솔로와 잔잔한 브러시 드럼","sec":120,"lyrics":"","file":"tracks/track-01.mp3"},{"n":2,"type":"inst","title":"눈 내리는 창가의 기타","sub":"포근한 어쿠스틱 기타 리드, 따뜻한 베이스","sec":116,"lyrics":"","file":"tracks/track-02.mp3"},{"n":3,"type":"inst","title":"조용한 서점의 오후","sub":"차분하고 아늑한 피아노·콘트라베이스 트리오","sec":120,"lyrics":"","file":"tracks/track-03.mp3"},{"n":4,"type":"inst","title":"따뜻한 코코아 한 모금","sub":"부드러운 로즈 일렉피아노, 나른한 스윙","sec":120,"lyrics":"","file":"tracks/track-04.mp3"},{"n":5,"type":"inst","title":"성탄절 거리의 오르골","sub":"은은한 글로켄슈필·오르골과 현악 피아노","sec":120,"lyrics":"","file":"tracks/track-05.mp3"},{"n":6,"type":"inst","title":"가로등 아래 느린 스윙","sub":"편안한 미디엄 스윙 재즈 트리오","sec":120,"lyrics":"","file":"tracks/track-06.mp3"},{"n":7,"type":"inst","title":"벽난로 곁의 첼로와 피아노","sub":"따뜻한 첼로 선율과 잔잔한 피아노 반주","sec":120,"lyrics":"","file":"tracks/track-07.mp3"},{"n":8,"type":"inst","title":"밤하늘의 눈꽃 왈츠","sub":"부드러운 3/4박자 재즈 왈츠 연주곡","sec":120,"lyrics":"","file":"tracks/track-08.mp3"},{"n":9,"type":"inst","title":"연말 밤의 작은 라운지","sub":"세련되고 아늑한 심야 재즈 바 무드","sec":120,"lyrics":"","file":"tracks/track-09.mp3"},{"n":10,"type":"inst","title":"새벽빛이 번지는 겨울날","sub":"고요하고 희망적인 피아노·기타 여운","sec":119,"lyrics":"","file":"tracks/track-10.mp3"},{"n":11,"type":"inst","title":"겨울 라디오의 피아노 트리오","sub":"경쾌한 피아노 트리오, 업라이트 베이스·브러시 드럼","sec":119,"lyrics":"","file":"tracks/track-11.mp3"},{"n":12,"type":"inst","title":"눈 덮인 오두막의 핑거스타일 기타","sub":"핑거스타일 어쿠스틱 기타 솔로, 따뜻한 우드 톤","sec":119,"lyrics":"","file":"tracks/track-12.mp3"},{"n":13,"type":"inst","title":"알토 색소폰의 겨울 오후","sub":"알토 색소폰이 이끄는 스무스 재즈","sec":120,"lyrics":"","file":"tracks/track-13.mp3"},{"n":14,"type":"inst","title":"뮤트 트럼펫의 달빛 발라드","sub":"하몬 뮤트 트럼펫과 느린 재즈 발라드","sec":120,"lyrics":"","file":"tracks/track-14.mp3"},{"n":15,"type":"inst","title":"비브라폰이 흔들리는 눈밤","sub":"비브라폰이 반짝이는 쿨 재즈","sec":120,"lyrics":"","file":"tracks/track-15.mp3"},{"n":16,"type":"inst","title":"첼로가 노래하는 슬로우 재즈","sub":"첼로와 스트링스, 재즈 피아노","sec":118,"lyrics":"","file":"tracks/track-16.mp3"},{"n":17,"type":"inst","title":"플루트가 속삭이는 첫눈 왈츠","sub":"플루트가 이끄는 3/4박자 재즈 왈츠","sec":120,"lyrics":"","file":"tracks/track-17.mp3"},{"n":18,"type":"inst","title":"클라리넷이 노래하는 겨울 밤","sub":"클라리넷이 이끄는 빈티지 스윙","sec":118,"lyrics":"","file":"tracks/track-18.mp3"},{"n":19,"type":"inst","title":"하프가 반짝이는 성탄 전야","sub":"하프 아르페지오와 현악 앙상블","sec":117,"lyrics":"","file":"tracks/track-19.mp3"},{"n":20,"type":"inst","title":"보사노바 겨울 산책로","sub":"나일론 기타와 플루트의 겨울 보사노바","sec":120,"lyrics":"","file":"tracks/track-20.mp3"},{"n":21,"type":"inst","title":"로즈 일렉피아노의 로파이 밤","sub":"로즈 피아노와 비닐 노이즈의 로파이 재즈","sec":120,"lyrics":"","file":"tracks/track-21.mp3"},{"n":22,"type":"inst","title":"연말 파티의 업비트 스윙","sub":"브라스 섹션이 신나는 빅밴드 스윙","sec":120,"lyrics":"","file":"tracks/track-22.mp3"},{"n":23,"type":"inst","title":"빈티지 아코디언의 겨울 왈츠","sub":"무제트 아코디언과 자이프 기타의 왈츠","sec":118,"lyrics":"","file":"tracks/track-23.mp3"},{"n":24,"type":"inst","title":"재즈 오르간의 소울풀한 밤","sub":"해먼드 오르간 트리오의 소울 재즈","sec":120,"lyrics":"","file":"tracks/track-24.mp3"},{"n":25,"type":"inst","title":"트롬본의 경쾌한 크리스마스","sub":"트롬본·클라리넷·밴조의 흥겨운 전통 재즈","sec":120,"lyrics":"","file":"tracks/track-25.mp3"},{"n":26,"type":"inst","title":"우쿨렐레와 겨울 캠핑","sub":"우쿨렐레와 핸드 퍼커션의 포근한 겨울","sec":120,"lyrics":"","file":"tracks/track-26.mp3"},{"n":27,"type":"inst","title":"바이올린 재즈의 눈길 산책","sub":"재즈 바이올린이 이끄는 자이프스윙","sec":120,"lyrics":"","file":"tracks/track-27.mp3"},{"n":28,"type":"inst","title":"하모니카의 겨울 블루스","sub":"크로매틱 하모니카의 멜로우 블루스","sec":120,"lyrics":"","file":"tracks/track-28.mp3"},{"n":29,"type":"inst","title":"플루겔혼의 따뜻한 겨울 밤","sub":"둥근 플루겔혼과 소프트 피아노 트리오","sec":120,"lyrics":"","file":"tracks/track-29.mp3"},{"n":30,"type":"inst","title":"아치탑 재즈 기타의 오후","sub":"할로우바디 재즈 기타 트리오","sec":120,"lyrics":"","file":"tracks/track-30.mp3"},{"n":31,"type":"inst","title":"마림바가 구르는 겨울 아침","sub":"마림바가 통통 튀는 소프트 재즈","sec":120,"lyrics":"","file":"tracks/track-31.mp3"},{"n":32,"type":"inst","title":"콘트라베이스 솔로의 고요한 밤","sub":"콘트라베이스가 노래하는 미니멀 재즈","sec":120,"lyrics":"","file":"tracks/track-32.mp3"},{"n":33,"type":"inst","title":"만돌린과 겨울 시골길","sub":"만돌린과 어쿠스틱 기타의 포근한 포크 재즈","sec":119,"lyrics":"","file":"tracks/track-33.mp3"},{"n":34,"type":"inst","title":"오카리나의 눈 내리는 오후","sub":"오카리나와 글로켄슈필의 동화 같은 겨울","sec":120,"lyrics":"","file":"tracks/track-34.mp3"},{"n":35,"type":"inst","title":"클린 일렉기타의 따뜻한 거실","sub":"클린 일렉기타와 로즈 피아노의 소울 재즈","sec":119,"lyrics":"","file":"tracks/track-35.mp3"},{"n":36,"type":"inst","title":"하프시코드의 겨울 바로크 재즈","sub":"하프시코드와 첼로·플루트의 체임버 재즈","sec":120,"lyrics":"","file":"tracks/track-36.mp3"},{"n":37,"type":"inst","title":"소프라노 색소폰의 별빛 발라드","sub":"소프라노 색소폰과 스트링스의 발라드","sec":119,"lyrics":"","file":"tracks/track-37.mp3"},{"n":38,"type":"inst","title":"겨울 숲의 앰비언트 재즈","sub":"일렉트릭 피아노 패드와 트럼펫의 앰비언트 재즈","sec":120,"lyrics":"","file":"tracks/track-38.mp3"},{"n":39,"type":"inst","title":"테너 색소폰의 진한 겨울밤","sub":"스모키한 테너 색소폰과 피아노 트리오","sec":120,"lyrics":"","file":"tracks/track-39.mp3"},{"n":40,"type":"inst","title":"겨울 끝자락의 피아노와 스트링스","sub":"피아노와 스트링스 오케스트라의 희망찬 피날레","sec":120,"lyrics":"","file":"tracks/track-40.mp3"}];
 
   var audio = document.getElementById('audio');
   var player = document.getElementById('player');
