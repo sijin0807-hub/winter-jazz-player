@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#1c120c">
-<title>겨울 재즈 연주곡 LP 플레이어 · 40곡</title>
-<meta name="description" content="포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 피아노·기타·색소폰·비브라폰·스트링스까지, 노래 없는 순수 연주곡 LP 플레이어">
-<meta property="og:title" content="겨울 재즈 연주곡 LP 플레이어 · 40곡">
-<meta property="og:description" content="포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 피아노·기타·색소폰·비브라폰·스트링스까지, 노래 없는 순수 연주곡">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#BFE4FA">
+<title>겨울 재즈 연주곡 플레이어 · 40곡</title>
+<meta name="description" content="포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 피아노·기타·색소폰·비브라폰·스트링스까지, 노래 없는 순수 연주곡 플레이어 · 포근한 겨울 동화 일러스트">
+<meta property="og:title" content="겨울 재즈 연주곡 플레이어 · 40곡">
+<meta property="og:description" content="포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 피아노·기타·색소폰·비브라폰·스트링스까지, 노래 없는 순수 연주곡 · 포근한 겨울 동화 일러스트">
 <meta property="og:type" content="website">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="겨울 재즈 연주곡">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preload" as="image" href="img/winter-01.jpg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -24,145 +25,168 @@
 <style>
 /*
   이 화면이 될 수 있는 것 셋:
-  ① 따뜻한 월넛 우드 턴테이블이 놓인 딥 에버그린 리스닝 룸 — 월넛 원목 플린스, 다크 그린 매트, 황동 톤암, 버건디 라벨
-  ② 눈 내린 창가의 크림빛 종이 앨범 재킷 — 린넨 질감의 아이보리 판지와 손으로 쓴 트랙 목록
-  ③ 버건디 벨벳 라운지의 황동 촛대 — 짙은 벨벳 소파, 금빛 조명, 극장 같은 어두운 홀
-  고른 것: ① 월넛 우드 × 딥 에버그린 × 버건디 × 황동.
-  바탕은 월넛 나무결(#1c120c → #2b1a11) 위에 딥 에버그린(#12332a) 리스닝 매트를 깔고,
-  LP 판·톤암·진행바·버튼은 검은 바이닐과 황동(#d9ae6a), 크림(#f7ecdb) 글씨로 읽는다.
-  버건디(#7e2434)는 재생 버튼과 재생 중인 곡 표시에만 쓰고, 화면은 LP 한 장이 놓인 턴테이블처럼 위에서 아래로 이어진다.
+  ① 눈 내린 창가의 하늘색 겨울 동화 — 맑은 하늘색 그라데이션 위에, 곡이 바뀔 때마다 포근한 겨울 동화 일러스트 다섯 장이
+     프로스티드 화이트 글래스 액자 안에서 크로스페이드로 바뀌고, 은은한 별·눈꽃이 반짝인다
+  ② 얼음 궁전 블루 홀 — 짙은 사파이어와 은빛
+  ③ 크림빛 종이 접기 북
+  고른 것: ① 하늘색 그라데이션 × 화이트 글래스 × 아이스 블루 × 포근한 골드 반짝임.
+  바탕은 #BFE4FA → #E8F6FF → #DCE9FB → #C6DCF8 하늘색 그라데이션 위에 반짝이는 4각 별을 띄우고,
+  카드·버튼은 반투명 흰 유리(글래스모피즘)에 딥 사파이어 네이비(#123254) 글씨로 읽는다.
+  강조색은 아이스 블루(#5DA8E8)·애저(#2E7BC4)이고, LP 판과 톤암 자리에는 겨울 일러스트 액자가 놓인다.
   제목은 Hahmlet, 버튼과 목록은 Pretendard, 앱 이름은 Jua.
 */
 :root{
-  --ground:#1c120c; --ground-2:#2b1a11;
-  --panel:#241710; --panel-2:#2e1d13;
-  --evergreen:#12332a; --evergreen-2:#0c241d; --evergreen-line:#2e5a4b;
-  --burgundy:#7e2434; --burgundy-2:#9a3145; --burgundy-deep:#5a1824;
-  --brass:#d9ae6a; --brass-2:#f0d29a; --brass-deep:#8a682f;
-  --cream:#f7ecdb; --quiet:#c9b79f; --faint:#9c8871;
-  --wood-1:#4d2d1a; --wood-2:#2e1a10;
-  --line:rgba(217,174,106,.28);
-  --shadow:0 16px 36px rgba(0,0,0,.45);
+  --sky-1:#BFE4FA; --sky-2:#E8F6FF; --sky-3:#C6DCF8; --sky-4:#DCE9FB; --sky-5:#D9DBFB;
+  --glass:rgba(255,255,255,.72); --glass-hi:rgba(255,255,255,.86); --glass-lo:rgba(255,255,255,.56);
+  --ink:#123254; --ink-2:#3D5E80; --quiet:#456586; --faint:#4F6E8F;
+  --ice:#5DA8E8; --ice-2:#8AC7F3; --azure:#2E7BC4; --azure-deep:#2568AE; --sapphire:#1B4F86;
+  --silver:#F4FAFF; --lavender:#DCDCFA; --gold:#E8B96A; --gold-soft:#FFF0C8;
+  --rose:#D94F6E;
+  --line:rgba(255,255,255,.9); --line-2:rgba(93,168,232,.28);
+  --shadow:0 18px 44px rgba(44,92,150,.20), 0 2px 6px rgba(44,92,150,.08);
+  --glow:inset 0 1px 0 rgba(255,255,255,.95), inset 0 -1px 0 rgba(93,168,232,.14);
 }
 *{box-sizing:border-box}
-html{color-scheme:dark;-webkit-text-size-adjust:100%}
+html{color-scheme:light;-webkit-text-size-adjust:100%}
 html,body{overflow-x:clip}
 body{
-  margin:0; min-height:100vh; color:var(--cream);
+  margin:0; min-height:100vh; color:var(--ink);
   font-family:Pretendard, system-ui, -apple-system, sans-serif;
   font-size:16px; line-height:1.55; letter-spacing:-.01em;
   font-variant-numeric:tabular-nums;
   background:
-    repeating-linear-gradient(92deg, rgba(255,225,180,.022) 0 2px, transparent 2px 9px),
-    linear-gradient(175deg, var(--ground-2) 0%, var(--ground) 55%, #150d08 100%);
+    radial-gradient(1100px 680px at 8% -10%, rgba(255,255,255,.94), transparent 62%),
+    radial-gradient(820px 600px at 94% 10%, rgba(222,222,252,.6), transparent 64%),
+    radial-gradient(900px 700px at 50% 112%, rgba(255,240,200,.38), transparent 62%),
+    linear-gradient(165deg, var(--sky-1) 0%, var(--sky-2) 28%, var(--sky-4) 54%, var(--sky-3) 80%, var(--sky-5) 100%);
   background-attachment:fixed;
   -webkit-tap-highlight-color:transparent;
 }
-:focus-visible{outline:2px solid var(--brass-2); outline-offset:3px}
+:focus-visible{outline:2px solid var(--azure); outline-offset:3px; border-radius:8px}
 button{font:inherit; color:inherit}
-.wrap{max-width:1060px; margin:0 auto; padding:20px 16px calc(38px + env(safe-area-inset-bottom))}
 .ico{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; flex:none}
+
+/* 하늘 배경 반짝임 */
+.sky{position:fixed; inset:0; overflow:hidden; pointer-events:none; z-index:0}
+.sparkle{position:absolute; display:block; background:currentColor; opacity:.5;
+  clip-path:polygon(50% 0, 57% 43%, 100% 50%, 57% 57%, 50% 100%, 43% 57%, 0 50%, 43% 43%);
+  filter:drop-shadow(0 0 5px rgba(255,255,255,.95)) drop-shadow(0 0 10px currentColor);
+  animation:twinkle var(--t,4s) ease-in-out var(--d,0s) infinite}
+@keyframes twinkle{0%,100%{opacity:.08; transform:scale(.5) rotate(0deg)} 50%{opacity:.95; transform:scale(1) rotate(28deg)}}
+
+.wrap{position:relative; z-index:1; max-width:1060px; margin:0 auto; padding:20px 16px calc(38px + env(safe-area-inset-bottom))}
 
 /* 머리글 */
 .head{display:flex; flex-direction:column; align-items:flex-start; gap:3px; padding:0 4px}
-.head h1{margin:0; font-family:Jua, Pretendard, sans-serif; font-weight:400; font-size:27px; line-height:1.2; letter-spacing:0; color:var(--brass-2); white-space:nowrap}
+.head h1{margin:0; display:flex; align-items:center; gap:8px; font-family:Jua, Pretendard, sans-serif; font-weight:400; font-size:27px; line-height:1.2; letter-spacing:0; color:var(--sapphire); white-space:nowrap; text-shadow:0 1px 0 rgba(255,255,255,.95), 0 0 18px rgba(255,255,255,.8)}
+.h-spark{width:20px; height:20px; flex:none; fill:var(--ice); filter:drop-shadow(0 0 6px rgba(124,192,242,.95)); animation:twinkle 3.4s ease-in-out infinite}
 .head p{margin:0; font-size:13px; color:var(--quiet)}
 
 .stage{display:grid; grid-template-columns:minmax(0,1fr); gap:16px; margin-top:16px}
 
-/* 플레이어 (턴테이블) */
-.player{background:linear-gradient(180deg, var(--panel-2), var(--panel)); border:1px solid var(--line); border-radius:28px; padding:16px 16px 18px; box-shadow:var(--shadow); min-width:0}
-.deck{position:relative; border-radius:24px; padding:20px 12px 22px; background:
-  repeating-linear-gradient(88deg, rgba(0,0,0,.10) 0 3px, transparent 3px 14px),
-  linear-gradient(160deg, var(--wood-1), var(--wood-2) 72%);
-  box-shadow:inset 0 1px 0 rgba(255,220,170,.22), inset 0 -3px 0 rgba(0,0,0,.35), 0 10px 24px rgba(0,0,0,.4);
-  display:flex; align-items:center; justify-content:center;}
-.mat{position:relative; width:min(76vw, 322px); aspect-ratio:1; border-radius:50%; background:radial-gradient(circle, var(--evergreen) 0 68%, var(--evergreen-2) 69% 100%); box-shadow:inset 0 0 0 2px rgba(217,174,106,.22), inset 0 8px 22px rgba(0,0,0,.55); display:flex; align-items:center; justify-content:center}
-.lp{position:relative; width:86%; aspect-ratio:1; border-radius:50%;
-  background:
-    radial-gradient(circle at 50% 50%, transparent 0 33%, rgba(0,0,0,.45) 33.5% 34.5%, transparent 35%),
-    repeating-radial-gradient(circle at 50% 50%, #0d0d0d 0 1.3px, #1f1f1f 1.3px 2.7px, #161616 2.7px 4px, #0f0f0f 4px 5.2px),
-    #121212;
-  box-shadow:0 6px 18px rgba(0,0,0,.6), inset 0 0 0 1px rgba(255,255,255,.06);
-  animation:spin 8s linear infinite; animation-play-state:paused;
-}
-.lp::after{content:""; position:absolute; inset:0; border-radius:50%; pointer-events:none;
-  background:conic-gradient(from 28deg, transparent 0 8%, rgba(255,244,220,.14) 12%, transparent 17% 50%, rgba(255,244,220,.10) 63%, transparent 70% 100%);}
-.is-playing .lp{animation-play-state:running}
-@keyframes spin{to{transform:rotate(360deg)}}
-.label{position:absolute; inset:30%; border-radius:50%; background:var(--cream); box-shadow:inset 0 0 0 3px var(--burgundy); text-align:center}
-.label-top{position:absolute; top:18%; left:50%; transform:translateX(-50%); font-family:Jua, Pretendard, sans-serif; font-size:7px; letter-spacing:0; color:var(--burgundy); line-height:1.2; white-space:nowrap}
-.label-sub{position:absolute; top:29.5%; left:50%; transform:translateX(-50%); font-size:6.4px; letter-spacing:.05em; color:var(--brass-deep); font-weight:700; line-height:1.2; white-space:nowrap}
-.label-sub.is-long{font-size:6px; letter-spacing:.01em}
-.label-no{position:absolute; left:50%; top:72%; transform:translate(-50%,-50%); font-family:Hahmlet, serif; font-weight:700; font-size:23px; line-height:1; color:#2b1a11}
-.spindle{position:absolute; width:11px; height:11px; border-radius:50%; background:radial-gradient(circle at 35% 35%, #fff5df, var(--brass-deep)); box-shadow:0 1px 2px rgba(0,0,0,.6); z-index:2}
+/* 플레이어 카드 (프로스티드 화이트 글래스) */
+.player{position:relative; background:linear-gradient(180deg, var(--glass-hi), var(--glass)); border:1px solid var(--line); border-radius:30px; padding:16px 16px 18px; box-shadow:var(--shadow), var(--glow); -webkit-backdrop-filter:blur(16px) saturate(1.25); backdrop-filter:blur(16px) saturate(1.25); min-width:0}
+.player > *{position:relative; z-index:1}
 
-.arm{position:absolute; top:6px; right:6px; width:min(34vw, 120px); height:auto; overflow:visible; pointer-events:none; filter:drop-shadow(2px 3px 3px rgba(0,0,0,.5))}
-.arm .arm-rot{transform-origin:88px 26px; transform:rotate(-20deg); transition:transform .6s cubic-bezier(.3,.9,.3,1)}
-.is-playing .arm .arm-rot{transform:rotate(2deg)}
+/* 겨울 일러스트 액자 */
+.deck{display:flex; justify-content:center}
+.frame{position:relative; margin:0; width:100%; max-width:360px; aspect-ratio:1; border-radius:26px; padding:10px;
+  background:linear-gradient(150deg, rgba(255,255,255,.96) 0%, rgba(222,238,252,.62) 44%, rgba(255,255,255,.9) 100%);
+  border:1px solid rgba(255,255,255,.98);
+  box-shadow:0 18px 34px rgba(46,104,164,.26), 0 0 0 1px rgba(93,168,232,.18), inset 0 1px 0 #fff, inset 0 -2px 6px rgba(93,168,232,.2)}
+.art{position:relative; width:100%; height:100%; border-radius:18px; overflow:hidden; background:#DCEBF9; isolation:isolate; box-shadow:inset 0 0 0 1px rgba(255,255,255,.6), 0 4px 14px rgba(30,80,140,.18)}
+.slide{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transform:scale(1.05); transition:opacity .95s ease, transform .95s ease; will-change:opacity, transform; pointer-events:none}
+.slide.is-active{opacity:1; animation:kenburns 22s ease-in-out infinite alternate; animation-play-state:paused}
+body.is-playing .slide.is-active{animation-play-state:running}
+@keyframes kenburns{from{transform:scale(1.04) translate(0,0)} to{transform:scale(1.13) translate(-1.6%,-1.2%)}}
+.art-glint{position:absolute; top:-20%; bottom:-20%; left:-30%; width:45%; pointer-events:none; z-index:3; mix-blend-mode:screen; filter:blur(2px);
+  background:linear-gradient(100deg, transparent 0%, rgba(255,255,255,.35) 38%, rgba(255,255,255,.8) 50%, rgba(255,255,255,.35) 62%, transparent 100%);
+  transform:skewX(-18deg) translateX(-170%); animation:glint 9s ease-in-out infinite}
+@keyframes glint{0%,58%{transform:skewX(-18deg) translateX(-170%)} 86%,100%{transform:skewX(-18deg) translateX(420%)}}
+.snow{position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:2}
+.flake{display:block; position:absolute; top:-8%; border-radius:50%; background:#fff; opacity:.8; box-shadow:0 0 6px rgba(255,255,255,.95); animation:snowfall linear infinite}
+.flake.star{border-radius:0; box-shadow:none; clip-path:polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%); filter:drop-shadow(0 0 4px rgba(255,255,255,.95)); animation-name:snowstar}
+@keyframes snowfall{
+  0%{top:-8%; opacity:0; transform:translateX(0)}
+  12%{opacity:.9}
+  85%{opacity:.8}
+  100%{top:106%; opacity:0; transform:translateX(var(--dx,16px))}
+}
+@keyframes snowstar{
+  0%{top:-8%; opacity:0; transform:translateX(0) rotate(0deg)}
+  12%{opacity:1}
+  85%{opacity:.9}
+  100%{top:106%; opacity:0; transform:translateX(var(--dx,-12px)) rotate(300deg)}
+}
+.art-cap{position:absolute; left:10px; bottom:10px; z-index:4; display:flex; align-items:center; gap:7px; max-width:calc(100% - 20px); width:fit-content; padding:7px 13px 7px 10px; border-radius:999px;
+  background:linear-gradient(90deg, rgba(15,45,78,.82), rgba(18,50,84,.72)); color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.35); font-size:12.5px; font-weight:600; letter-spacing:-.01em; line-height:1.3;
+  border:1px solid rgba(255,255,255,.4); box-shadow:0 4px 12px rgba(10,40,80,.25), inset 0 1px 0 rgba(255,255,255,.25);
+  -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); white-space:nowrap; overflow:hidden}
+.art-cap .spark{flex:none; width:15px; height:15px; fill:var(--gold-soft); stroke:none; filter:drop-shadow(0 0 4px rgba(255,233,184,.95)); animation:twinkle 2.8s ease-in-out infinite}
+.art-cap span{overflow:hidden; text-overflow:ellipsis}
 
 /* 지금 듣는 곡 */
 .now{display:flex; align-items:center; gap:12px; margin:18px 4px 0}
-.now-no{flex:none; width:44px; height:44px; border-radius:50%; background:var(--evergreen); border:1px solid var(--evergreen-line); display:flex; align-items:center; justify-content:center; font-family:Hahmlet, serif; font-weight:700; font-size:17px; color:var(--brass-2)}
+.now-no{flex:none; width:44px; height:44px; border-radius:50%; background:linear-gradient(160deg, var(--azure), #1F5F9F); border:1px solid rgba(255,255,255,.9); display:flex; align-items:center; justify-content:center; font-family:Hahmlet, serif; font-weight:700; font-size:17px; color:#fff; box-shadow:0 4px 10px rgba(46,123,196,.35), inset 0 1px 0 rgba(255,255,255,.45), 0 0 0 3px rgba(255,255,255,.55)}
 .now-text{min-width:0; flex:1}
-.now-title{margin:0; font-family:Hahmlet, serif; font-weight:700; font-size:22px; line-height:1.3; text-wrap:balance}
+.now-title{margin:0; font-family:Hahmlet, serif; font-weight:700; font-size:22px; line-height:1.3; text-wrap:balance; color:var(--ink)}
 .now-sub{margin:2px 0 0; font-size:13.5px; color:var(--quiet)}
-.now-heart{flex:none; width:48px; height:48px; border-radius:50%; border:none; background:rgba(247,236,219,.08); display:flex; align-items:center; justify-content:center; color:var(--quiet); cursor:pointer; transition:transform .12s ease-out, background .15s}
+.now-heart{flex:none; width:48px; height:48px; border-radius:50%; border:1px solid rgba(255,255,255,.9); background:rgba(255,255,255,.6); box-shadow:0 3px 10px rgba(46,104,164,.16), inset 0 1px 0 #fff; display:flex; align-items:center; justify-content:center; color:var(--quiet); cursor:pointer; transition:transform .12s ease-out, background .15s, color .15s}
 .now-heart .ico{width:24px; height:24px}
 .now-heart:active{transform:scale(.9)}
-.now-heart[aria-pressed="true"]{color:#ff8fa3; background:rgba(126,36,52,.45)}
+.now-heart[aria-pressed="true"]{color:var(--rose); background:rgba(255,228,234,.9); border-color:rgba(217,79,110,.4)}
 .now-heart[aria-pressed="true"] .ico{fill:currentColor}
-.err{margin:8px 4px 0; font-size:13px; color:#ffb4a8}
-.err[hidden]{display:none}
+.err{margin:8px 4px 0; font-size:13px; color:#A12A21}
 
 /* 진행 바 */
 .seek{margin:14px 2px 0}
 .seek input{appearance:none; -webkit-appearance:none; width:100%; height:44px; margin:0; background:transparent; cursor:pointer; display:block}
-.seek input::-webkit-slider-runnable-track{height:8px; border-radius:99px; background:linear-gradient(to right, var(--brass) 0 var(--pct,0%), rgba(247,236,219,.18) var(--pct,0%) 100%)}
-.seek input::-moz-range-track{height:8px; border-radius:99px; background:rgba(247,236,219,.18)}
-.seek input::-moz-range-progress{height:8px; border-radius:99px; background:var(--brass)}
-.seek input::-webkit-slider-thumb{appearance:none; -webkit-appearance:none; width:20px; height:20px; margin-top:-6px; border-radius:50%; background:var(--cream); border:3px solid var(--brass); box-shadow:0 2px 5px rgba(0,0,0,.5)}
-.seek input::-moz-range-thumb{width:16px; height:16px; border-radius:50%; background:var(--cream); border:3px solid var(--brass)}
+.seek input::-webkit-slider-runnable-track{height:8px; border-radius:99px; background:linear-gradient(to right, var(--ice-2) 0%, var(--azure) var(--pct,0%), rgba(18,50,84,.14) var(--pct,0%) 100%); box-shadow:inset 0 1px 2px rgba(18,50,84,.16)}
+.seek input::-moz-range-track{height:8px; border-radius:99px; background:rgba(18,50,84,.14); box-shadow:inset 0 1px 2px rgba(18,50,84,.16)}
+.seek input::-moz-range-progress{height:8px; border-radius:99px; background:linear-gradient(to right, var(--ice-2), var(--azure))}
+.seek input::-webkit-slider-thumb{appearance:none; -webkit-appearance:none; width:20px; height:20px; margin-top:-6px; border-radius:50%; background:#fff; border:3px solid var(--azure); box-shadow:0 0 0 3px rgba(93,168,232,.25), 0 2px 5px rgba(20,60,110,.3)}
+.seek input::-moz-range-thumb{width:16px; height:16px; border-radius:50%; background:#fff; border:3px solid var(--azure); box-shadow:0 0 0 3px rgba(93,168,232,.25)}
 .times{display:flex; justify-content:space-between; margin:-4px 4px 0; font-size:12.5px; color:var(--quiet)}
 
 /* 조작 버튼 */
 .ctrl{display:flex; align-items:flex-start; justify-content:center; gap:6px; margin-top:12px}
-.cbtn{appearance:none; border:none; background:transparent; min-width:56px; min-height:60px; padding:6px 4px; border-radius:16px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; color:var(--quiet); cursor:pointer; font-size:11px; line-height:1.2; transition:transform .12s ease-out, color .15s, background .15s; white-space:nowrap}
+.cbtn{appearance:none; border:none; background:transparent; min-width:56px; min-height:60px; padding:6px 4px; border-radius:16px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; color:var(--ink-2); cursor:pointer; font-size:11px; line-height:1.2; transition:transform .12s ease-out, color .15s, background .15s; white-space:nowrap}
 .cbtn .ico{width:25px; height:25px}
 .cbtn:active{transform:scale(.92)}
-.cbtn[aria-pressed="true"], .cbtn.on{color:var(--brass-2)}
-.cbtn.on{background:rgba(217,174,106,.12)}
-.play{flex:none; width:68px; height:68px; min-width:68px; min-height:68px; border-radius:50%; background:linear-gradient(180deg, var(--burgundy-2), var(--burgundy)); color:var(--cream); box-shadow:0 6px 16px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.22); padding:0}
+.cbtn[aria-pressed="true"], .cbtn.on{color:var(--sapphire)}
+.cbtn.on{background:linear-gradient(180deg, rgba(255,255,255,.75), rgba(190,226,250,.45)); box-shadow:inset 0 0 0 1px rgba(93,168,232,.38), 0 2px 6px rgba(46,104,164,.12)}
+.play{flex:none; width:68px; height:68px; min-width:68px; min-height:68px; border-radius:50%; background:linear-gradient(180deg, #3D8AD4 0%, #2A72BC 42%, #1F5E9E 100%); color:#fff; box-shadow:0 8px 18px rgba(37,104,174,.42), 0 0 0 3px rgba(255,255,255,.7), inset 0 1px 0 rgba(255,255,255,.45); padding:0}
 .play .ico{width:30px; height:30px; fill:currentColor; stroke:none}
+.cbtn.play, .cbtn.play[aria-pressed="true"]{color:#fff; font-weight:600}
 .play:active{transform:scale(.94)}
 
 /* 보관함(목록) */
-.library{min-width:0; background:linear-gradient(180deg, var(--panel-2), var(--panel)); border:1px solid var(--line); border-radius:28px; padding:14px 12px 16px; box-shadow:var(--shadow)}
+.library{position:relative; min-width:0; background:linear-gradient(180deg, var(--glass), var(--glass-lo)); border:1px solid var(--line); border-radius:30px; padding:14px 12px 16px; box-shadow:var(--shadow), var(--glow); -webkit-backdrop-filter:blur(16px) saturate(1.25); backdrop-filter:blur(16px) saturate(1.25)}
 .tabs{display:flex; gap:6px; padding:2px}
 .tabs .tab{padding:4px 14px}
-.lib-meta{margin-left:auto; align-self:center; padding-right:6px; font-size:11.5px; color:var(--faint); letter-spacing:.02em; white-space:nowrap}
-.tab{appearance:none; border:none; min-width:0; min-height:46px; border-radius:14px; background:transparent; color:var(--quiet); font-weight:700; font-size:13px; letter-spacing:-.02em; padding:4px 2px; display:flex; align-items:center; justify-content:center; gap:3px; white-space:nowrap; cursor:pointer; transition:transform .12s ease-out, background .15s}
-.tab .cnt{font-weight:600; font-size:11.5px; opacity:.8}
-.tab[aria-pressed="true"]{background:var(--evergreen); color:var(--cream); box-shadow:inset 0 0 0 1px var(--evergreen-line)}
+.lib-meta{margin-left:auto; align-self:center; padding-right:6px; font-size:11.5px; font-weight:600; color:var(--faint); letter-spacing:.02em; white-space:nowrap}
+.tab{appearance:none; border:none; min-width:0; min-height:46px; border-radius:14px; background:rgba(255,255,255,.5); box-shadow:inset 0 0 0 1px rgba(255,255,255,.85); color:var(--ink-2); font-weight:700; font-size:13px; letter-spacing:-.02em; padding:4px 2px; display:flex; align-items:center; justify-content:center; gap:3px; white-space:nowrap; cursor:pointer; transition:transform .12s ease-out, background .15s, color .15s}
+.tab .cnt{font-weight:600; font-size:11.5px; opacity:.85}
+.tab[aria-pressed="true"]{background:linear-gradient(180deg, #3580CC, #2568AE); color:#fff; box-shadow:0 4px 12px rgba(37,104,174,.32), inset 0 1px 0 rgba(255,255,255,.35)}
 .tab:active{transform:scale(.97)}
 .tab .ico{width:16px; height:16px; display:none}
 @media (min-width:560px){ .tab{font-size:14px; gap:4px} .tab .ico{display:block} }
-.tab[aria-pressed="true"] .ico{fill:#ff8fa3; stroke:#ff8fa3; color:#ff8fa3}
+.tab[aria-pressed="true"] .ico{fill:#FFD3DC; stroke:#FFD3DC; color:#FFD3DC}
 
 .list{list-style:none; margin:10px 0 0; padding:0; display:flex; flex-direction:column; gap:6px}
-.track{display:flex; align-items:center; border-radius:16px; background:rgba(247,236,219,.045); transition:background .2s}
+.track{display:flex; align-items:center; border-radius:16px; background:rgba(255,255,255,.5); border:1px solid rgba(255,255,255,.78); box-shadow:0 1px 0 rgba(255,255,255,.8) inset; transition:background .2s, box-shadow .2s, border-color .2s}
 .track[hidden]{display:none}
 .track-main{appearance:none; border:none; background:transparent; flex:1; min-width:0; min-height:62px; padding:8px 4px 8px 8px; display:flex; align-items:center; gap:10px; text-align:left; cursor:pointer; border-radius:16px; transition:transform .12s ease-out}
 .track-main:active{transform:scale(.985)}
-.t-no{flex:none; width:30px; height:30px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:Hahmlet, serif; font-weight:700; font-size:13px; color:var(--brass-2); background:rgba(217,174,106,.12); border:1px solid rgba(217,174,106,.22)}
+.t-no{flex:none; width:30px; height:30px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:Hahmlet, serif; font-weight:700; font-size:13px; color:var(--sapphire); background:rgba(93,168,232,.14); border:1px solid rgba(46,123,196,.25)}
 .t-text{min-width:0; flex:1}
-.t-title{display:block; font-weight:700; font-size:15.5px; font-family:Hahmlet, serif; line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.t-title{display:block; font-weight:700; font-size:15.5px; font-family:Hahmlet, serif; line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:var(--ink)}
 .t-sub{display:block; font-size:12.5px; color:var(--quiet); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:1px}
 .t-time{flex:none; font-size:13px; color:var(--quiet); padding-right:2px}
-.track.now-track{background:linear-gradient(90deg, rgba(126,36,52,.5), rgba(126,36,52,.16))}
-.track.now-track .t-no{background:var(--burgundy); border-color:var(--burgundy-2); color:var(--cream)}
+.track.now-track{background:linear-gradient(90deg, rgba(93,168,232,.32), rgba(255,255,255,.68)); border-color:rgba(93,168,232,.55); box-shadow:0 4px 12px rgba(46,123,196,.16), inset 0 1px 0 rgba(255,255,255,.9)}
+.track.now-track .t-no{background:linear-gradient(160deg, var(--azure), #1F5F9F); border-color:#2568AE; color:#fff; box-shadow:0 2px 6px rgba(37,104,174,.35)}
 .eq{display:none; gap:2px; align-items:flex-end; height:14px}
-.eq i{display:block; width:3px; border-radius:2px; background:var(--cream); animation:eq 0.9s ease-in-out infinite}
+.eq i{display:block; width:3px; border-radius:2px; background:#fff; animation:eq 0.9s ease-in-out infinite}
 .eq i:nth-child(1){height:6px; animation-delay:-.2s}
 .eq i:nth-child(2){height:12px; animation-delay:-.5s}
 .eq i:nth-child(3){height:8px; animation-delay:-.1s}
@@ -173,11 +197,11 @@ button{font:inherit; color:inherit}
 .heart{appearance:none; border:none; background:transparent; flex:none; width:48px; height:48px; margin-right:4px; border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--faint); cursor:pointer; transition:transform .12s ease-out}
 .heart .ico{width:22px; height:22px}
 .heart:active{transform:scale(.88)}
-.heart[aria-pressed="true"]{color:#ff8fa3}
+.heart[aria-pressed="true"]{color:var(--rose)}
 .heart[aria-pressed="true"] .ico{fill:currentColor}
-.empty-fav{margin:14px 4px 4px; padding:22px 14px; border-radius:16px; background:rgba(12,36,29,.5); text-align:center; font-size:14px; color:var(--quiet); line-height:1.7}
+.empty-fav{margin:14px 4px 4px; padding:22px 14px; border-radius:16px; background:rgba(255,255,255,.6); border:1px dashed rgba(93,168,232,.4); text-align:center; font-size:14px; color:var(--quiet); line-height:1.7}
 .empty-fav[hidden]{display:none}
-.empty-fav b{display:block; color:var(--cream); font-size:15px; margin-bottom:4px}
+.empty-fav b{display:block; color:var(--ink); font-size:15px; margin-bottom:4px}
 
 .foot{margin-top:16px; padding:0 2px}
 .foot-note{margin:10px 4px 0; text-align:center; font-size:12.5px; color:var(--faint); line-height:1.6}
@@ -194,48 +218,51 @@ button{font:inherit; color:inherit}
   .head h1{font-size:32px}
   .stage{grid-template-columns:minmax(0, 1.04fr) minmax(0, 1fr); gap:22px; align-items:start; margin-top:20px}
   .player{padding:20px 20px 22px}
-  .library{padding:16px 16px 18px; max-height:calc(100vh - 40px); overflow:auto; scrollbar-width:thin; scrollbar-color:var(--brass-deep) transparent}
-  .mat{width:min(30vw, 340px)}
+  .library{padding:16px 16px 18px; max-height:calc(100vh - 40px); overflow:auto; scrollbar-width:thin; scrollbar-color:var(--ice) transparent}
+  .frame{max-width:380px}
+}
+@media (max-width:359px){
+  .art-cap{font-size:11.5px; padding:6px 10px 6px 8px}
+  .now-title{font-size:20px}
 }
 @media (prefers-reduced-motion:reduce){
-  .lp{animation-duration:24s}
-  .arm .arm-rot{transition:none}
+  .slide{transition-duration:.01s}
+  .slide.is-active{animation:none; transform:none}
+  .art-glint, .snow, .h-spark, .art-cap .spark{display:none}
+  .sparkle{animation:none; opacity:.35}
   .eq i{animation:none}
+  .cbtn, .track-main, .play, .heart, .now-heart, .tab{transition:none}
 }
 </style>
 </head>
 <body>
+<div class="sky" id="sky" aria-hidden="true"></div>
 <main class="wrap">
 
   <header class="head">
-    <h1>겨울 재즈 연주곡 LP</h1>
+    <h1>겨울 재즈 연주곡 <svg class="h-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l2.3 7.9 7.9 2.3-7.9 2.3-2.3 7.9-2.3-7.9-7.9-2.3 7.9-2.3z"/></svg></h1>
     <p>포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 노래 없는 순수 연주곡 · 총 약 80분</p>
   </header>
 
   <div class="stage">
 
-    <section class="player" id="player" aria-label="턴테이블 플레이어">
-      <div class="deck" aria-hidden="true">
-        <div class="mat">
-          <div class="lp" id="lp">
-            <span class="label">
-              <span class="label-top">WINTER JAZZ POP</span>
-              <span class="label-sub" id="labelSub">SIDE A · INSTRUMENTAL</span>
-              <span class="label-no" id="labelNo">01</span>
-            </span>
+    <section class="player" id="player" aria-label="겨울 재즈 연주곡 플레이어">
+      <div class="deck">
+        <figure class="frame" id="frame" role="img" aria-label="겨울 일러스트 1번째 / 5 · 눈 내리는 숲속 오두막">
+          <div class="art">
+            <img class="slide is-active" src="img/winter-01.jpg" alt="" width="900" height="900" decoding="async">
+            <img class="slide" src="img/winter-02.jpg" alt="" width="900" height="900" decoding="async">
+            <img class="slide" src="img/winter-03.jpg" alt="" width="900" height="900" decoding="async">
+            <img class="slide" src="img/winter-04.jpg" alt="" width="900" height="900" decoding="async">
+            <img class="slide" src="img/winter-05.jpg" alt="" width="900" height="900" decoding="async">
+            <span class="art-glint" aria-hidden="true"></span>
+            <div class="snow" id="snow" aria-hidden="true"></div>
+            <figcaption class="art-cap">
+              <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l2.3 7.9 7.9 2.3-7.9 2.3-2.3 7.9-2.3-7.9-7.9-2.3 7.9-2.3z"/></svg>
+              <span id="artCap">01 / 05 · 눈 내리는 숲속 오두막</span>
+            </figcaption>
           </div>
-          <span class="spindle"></span>
-        </div>
-        <svg class="arm" viewBox="0 0 140 150" aria-hidden="true">
-          <circle cx="88" cy="26" r="21" fill="#12332a" stroke="#d9ae6a" stroke-width="2"/>
-          <circle cx="88" cy="26" r="7" fill="#d9ae6a"/>
-          <g class="arm-rot">
-            <path d="M88 26 L44 128" stroke="#d9ae6a" stroke-width="5" stroke-linecap="round"/>
-            <path d="M88 26 L44 128" stroke="#f0d29a" stroke-width="1.4" stroke-linecap="round" opacity=".7"/>
-            <rect x="30" y="122" width="28" height="14" rx="4" transform="rotate(22 44 129)" fill="#f7ecdb" stroke="#8a682f" stroke-width="1.5"/>
-            <rect x="37" y="132" width="14" height="8" rx="2" transform="rotate(22 44 136)" fill="#7e2434"/>
-          </g>
-        </svg>
+        </figure>
       </div>
 
       <div class="now">
@@ -286,7 +313,7 @@ button{font:inherit; color:inherit}
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.2-4.4-7.2-9.6A4.1 4.1 0 0 1 12 8.2a4.1 4.1 0 0 1 7.2 2.5c0 5.2-7.2 9.6-7.2 9.6z"/></svg>
           즐겨찾기만 <span class="cnt" id="favCnt">0</span>
         </button>
-        <span class="lib-meta">SIDE A · INSTRUMENTAL · 40곡</span>
+        <span class="lib-meta">INSTRUMENTAL · 40곡</span>
       </div>
 
       <ol class="list" id="list"></ol>
@@ -296,7 +323,7 @@ button{font:inherit; color:inherit}
       </div>
 
       <div class="foot">
-        <p class="foot-note">겨울 재즈 연주곡 LP 플레이어 · 40곡 (노래 없는 연주곡 · 총 약 80분)</p>
+        <p class="foot-note">겨울 재즈 연주곡 플레이어 · 40곡 (노래 없는 연주곡 · 총 약 80분)</p>
         <p class="foot-note">하트와 마지막으로 듣던 곡은 이 브라우저에 저장돼요.</p>
       </div>
     </section>
@@ -312,9 +339,11 @@ button{font:inherit; color:inherit}
 
   var audio = document.getElementById('audio');
   var player = document.getElementById('player');
-  var lp = document.getElementById('lp');
-  var labelNo = document.getElementById('labelNo');
-  var labelSub = document.getElementById('labelSub');
+  var frameEl = document.getElementById('frame');
+  var artCap = document.getElementById('artCap');
+  var snowEl = document.getElementById('snow');
+  var skyEl = document.getElementById('sky');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('#frame .slide'));
   var nowNo = document.getElementById('nowNo');
   var nowTitle = document.getElementById('nowTitle');
   var nowSub = document.getElementById('nowSub');
@@ -395,10 +424,14 @@ button{font:inherit; color:inherit}
       if (typeof MediaMetadata !== 'function') return;
       var init = {
         title: t.title,
-        artist: '겨울 재즈 연주곡 LP 플레이어',
-        album: 'SIDE A · Instrumental · ' + TRACKS.length + '곡'
+        artist: '겨울 재즈 연주곡 플레이어',
+        album: 'Instrumental · ' + TRACKS.length + '곡'
       };
-      if (MS_ART.length) init.artwork = MS_ART;
+      var artList = MS_ART.slice();
+      if (artCur >= 0 && slides[artCur]) {
+        artList.unshift({ src: slides[artCur].src, sizes: '900x900', type: 'image/jpeg' });
+      }
+      if (artList.length) init.artwork = artList;
       navigator.mediaSession.metadata = new MediaMetadata(init);
     } catch (e) {}
   }
@@ -457,6 +490,68 @@ button{font:inherit; color:inherit}
       updatePlaybackState();
     });
   }
+
+  // ── 겨울 동화 일러스트 5장: 곡이 바뀔 때마다 액자 속 그림이 크로스페이드로 바뀐다 ──
+  var ART_TITLES = [
+    '눈 내리는 숲속 오두막',
+    '목도리 놓인 눈 덮인 벤치',
+    '가로등 밝은 눈 덮인 골목',
+    '전구 반짝이는 창가의 머그컵',
+    '달빛과 등불 비치는 얼어붙은 연못'
+  ];
+  var artCur = -1;
+  function setArt(i){
+    if (!slides.length) return;
+    var k = ((i % slides.length) + slides.length) % slides.length;
+    if (k === artCur) return;
+    artCur = k;
+    slides.forEach(function(el, j){ el.classList.toggle('is-active', j === k); });
+    var label = pad2(k + 1) + ' / ' + pad2(slides.length) + ' · ' + ART_TITLES[k];
+    if (artCap) artCap.textContent = label;
+    if (frameEl) frameEl.setAttribute('aria-label', '겨울 일러스트 ' + (k + 1) + '번째 / ' + slides.length + ' · ' + ART_TITLES[k]);
+  }
+
+  // ── 겨울 반짝임: 액자 속 눈송이·별, 하늘 배경 스파클 ──
+  function seed(n){ var x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+  (function makeWinter(){
+    var i, j, el;
+    if (snowEl) {
+      for (i = 0; i < 24; i++) {
+        el = document.createElement('i');
+        var star = i % 4 === 0;
+        el.className = star ? 'flake star' : 'flake';
+        var sz = star ? 8 + seed(i) * 6 : 2 + seed(i + 50) * 3;
+        el.style.left = (seed(i + 9) * 100).toFixed(1) + '%';
+        el.style.width = sz.toFixed(1) + 'px';
+        el.style.height = sz.toFixed(1) + 'px';
+        el.style.animationDuration = (star ? 9 + seed(i + 3) * 7 : 6.5 + seed(i + 3) * 8).toFixed(1) + 's';
+        el.style.animationDelay = '-' + (seed(i + 17) * 14).toFixed(1) + 's';
+        el.style.setProperty('--dx', ((seed(i + 23) - 0.5) * 48).toFixed(0) + 'px');
+        if (star) {
+          el.style.color = seed(i + 31) > 0.5 ? '#FFF0C8' : '#E6F5FF';
+          el.style.background = 'currentColor';
+        } else {
+          el.style.opacity = (0.55 + seed(i + 41) * 0.4).toFixed(2);
+        }
+        snowEl.appendChild(el);
+      }
+    }
+    if (skyEl) {
+      for (j = 0; j < 18; j++) {
+        el = document.createElement('span');
+        el.className = 'sparkle';
+        var s = 6 + seed(j + 80) * 12;
+        el.style.left = (seed(j + 60) * 97).toFixed(1) + '%';
+        el.style.top = (seed(j + 70) * 95).toFixed(1) + '%';
+        el.style.width = s.toFixed(1) + 'px';
+        el.style.height = s.toFixed(1) + 'px';
+        el.style.color = seed(j + 90) > 0.72 ? '#FFE6AE' : (seed(j + 95) > 0.5 ? '#FFFFFF' : '#CDEBFF');
+        el.style.setProperty('--t', (3.2 + seed(j + 100) * 3.6).toFixed(1) + 's');
+        el.style.setProperty('--d', '-' + (seed(j + 110) * 6).toFixed(1) + 's');
+        skyEl.appendChild(el);
+      }
+    }
+  })();
 
   // 목록 만들기
   var rows = [];
@@ -525,9 +620,7 @@ button{font:inherit; color:inherit}
 
   function renderNow(save){
     var t = TRACKS[idx];
-    labelNo.textContent = pad2(t.n);
-    labelSub.textContent = 'SIDE A · INSTRUMENTAL';
-    labelSub.classList.toggle('is-long', true);
+    setArt(idx);
     nowNo.textContent = pad2(t.n);
     nowTitle.textContent = t.title;
     nowSub.textContent = t.sub;
@@ -732,6 +825,9 @@ button{font:inherit; color:inherit}
   bindMediaSession();
   updateMediaMetadata();
   updatePlaybackState();
+  for (var pk = 1; pk < slides.length; pk++) {
+    var pre = new Image(); pre.src = slides[pk].getAttribute('src');
+  }
 })();
 </script>
 </body>

@@ -1,14 +1,14 @@
 {
-  "name": "겨울 재즈 연주곡 LP 플레이어 · 40곡",
+  "name": "겨울 재즈 연주곡 플레이어 · 40곡",
   "short_name": "겨울 재즈 연주곡",
-  "description": "포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 노래 없는 순수 연주곡 LP 플레이어",
+  "description": "포근한 겨울 어쿠스틱 재즈 연주곡 40곡 · 노래 없는 순수 연주곡 플레이어 · 포근한 겨울 동화 일러스트",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#1c120c",
-  "theme_color": "#1c120c",
+  "background_color": "#DCE9FB",
+  "theme_color": "#BFE4FA",
   "icons": [
     {
       "src": "icons/icon-192.png",
