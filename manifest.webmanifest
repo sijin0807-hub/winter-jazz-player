@@ -1,0 +1,26 @@
+{
+  "name": "겨울 재즈 연주곡 LP 플레이어 · 10곡",
+  "short_name": "겨울 재즈 연주곡",
+  "description": "포근한 겨울 어쿠스틱 재즈 연주곡 10곡 · 가사 없는 피아노·기타·재즈 트리오",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1c120c",
+  "theme_color": "#1c120c",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
